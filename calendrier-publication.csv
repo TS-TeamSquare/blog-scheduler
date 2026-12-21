@@ -1003,8 +1003,8 @@ date,repo,domaine,ville,label,activite,fiche,angle,statut
 2026-12-20T13:07:00.000Z,team-square-bapteme-hdf,bapteme-hautsdefrance.fr,les Hauts-de-France,Baptême,Bapteme (TS Events),,11,deployed
 2026-12-20T16:49:00.000Z,team-square-activite-douai,activites-douai.fr,Douai,Activités,Panorama 23 activites,,12,deployed
 2026-12-20T17:00:00.000Z,team-square-evjf-hdf,evjf-hautsdefrance.fr,les Hauts-de-France,EVJF,EVJF,,12,deployed
-2026-12-21T13:42:00.000Z,team-square-lancer-de-hache-hdf,lancerdehaches-hautsdefrance.fr,les Hauts-de-France,Lancer de hache,Lancer de Hache,lancer-de-hache,12,planned
-2026-12-21T17:07:00.000Z,team-square-communion-lille,communion-lille.fr,Lille,Communion,Communion (TS Events),,12,planned
+2026-12-21T13:42:00.000Z,team-square-lancer-de-hache-hdf,lancerdehaches-hautsdefrance.fr,les Hauts-de-France,Lancer de hache,Lancer de Hache,lancer-de-hache,12,deployed
+2026-12-21T17:07:00.000Z,team-square-communion-lille,communion-lille.fr,Lille,Communion,Communion (TS Events),,12,deployed
 2026-12-22T17:23:00.000Z,team-square-actiongame-lens,actiongame-lens.fr,Lens,Action Game,Cube Challenge,cube-challenge,13,planned
 2026-12-22T18:42:00.000Z,team-square-enterrementviegarcon-hdf,enterrementviegarcon-hautsdefrance.fr,les Hauts-de-France,EVG,EVG,,13,planned
 2026-12-23T11:18:00.000Z,team-square-seminaire-douai,seminaire-douai.fr,Douai,Séminaire,Seminaire,,12,planned
