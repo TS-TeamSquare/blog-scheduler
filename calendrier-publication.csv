@@ -1023,11 +1023,11 @@ date,repo,domaine,ville,label,activite,fiche,angle,statut
 2026-12-24T15:18:00.000Z,team-square-realitevirtuelle-lille,realitevirtuelle-lille.fr,Lille,Réalité virtuelle,Réalité Virtuelle,realite-virtuelle,13,deployed
 2026-12-24T16:00:00.000Z,team-square-evg-lille,evg-lille.fr,Lille,EVG,EVG,,13,deployed
 2026-12-24T17:49:00.000Z,team-square-seminaire-lille,lille-seminaire.fr,Lille,Séminaire,Seminaire,,13,deployed
-2026-12-25T09:18:00.000Z,team-square-lancerdehaches-lens,lancerdehaches-lens.fr,Lens,Lancer de hache,Lancer de Hache,lancer-de-hache,13,planned
-2026-12-25T10:18:00.000Z,team-square-escape-game-arras,escapegame-arras.fr,Arras,Escape Game,Chasse au Tresor,chasse-au-tresor,13,planned
-2026-12-25T11:49:00.000Z,team-square-enterrementviecelibataire-hdf,enterrementviecelibataire-hautsdefrance.fr,les Hauts-de-France,Enterrement de vie de célibataire,EVG/EVJF generique,,13,planned
-2026-12-25T12:23:00.000Z,team-square-realitevirtuelle-douai,realitevirtuelle-douai.fr,Douai,Réalité virtuelle,Réalité Virtuelle,realite-virtuelle,13,planned
-2026-12-25T12:23:00.000Z,team-square-evjf-lille,lille-evjf.fr,Lille,EVJF,EVJF,,12,planned
+2026-12-25T09:18:00.000Z,team-square-lancerdehaches-lens,lancerdehaches-lens.fr,Lens,Lancer de hache,Lancer de Hache,lancer-de-hache,13,deployed
+2026-12-25T10:18:00.000Z,team-square-escape-game-arras,escapegame-arras.fr,Arras,Escape Game,Chasse au Tresor,chasse-au-tresor,13,deployed
+2026-12-25T11:49:00.000Z,team-square-enterrementviecelibataire-hdf,enterrementviecelibataire-hautsdefrance.fr,les Hauts-de-France,Enterrement de vie de célibataire,EVG/EVJF generique,,13,deployed
+2026-12-25T12:23:00.000Z,team-square-realitevirtuelle-douai,realitevirtuelle-douai.fr,Douai,Réalité virtuelle,Réalité Virtuelle,realite-virtuelle,13,deployed
+2026-12-25T12:23:00.000Z,team-square-evjf-lille,lille-evjf.fr,Lille,EVJF,EVJF,,12,deployed
 2026-12-25T13:42:00.000Z,team-square-realitevirtuelle-hdf,realitevirtuelle-hautsdefrance.fr,les Hauts-de-France,Réalité virtuelle,Réalité Virtuelle,realite-virtuelle,13,planned
 2026-12-25T15:07:00.000Z,team-square-simuateurdevol-lille,simulateurdevol-lille.fr,Lille,Simulateur de vol,Mirage 2000 + Airbus A320,simulateur,13,planned
 2026-12-25T18:54:00.000Z,team-square-enterrementviejeunefille-hdf,enterrementviejeunefille-hautsdefrance.fr,les Hauts-de-France,EVJF,EVJF,,13,planned
